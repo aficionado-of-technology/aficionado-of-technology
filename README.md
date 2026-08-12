@@ -1,6 +1,6 @@
 ## Hi, I'm Vincent Ohola 👋
 
-### Chemical & Process Engineer → Computer Science → Technology Aficionado
+### Chemical & Process Engineering → Computer Science → Technology Aficionado
 
 I have a background in **Chemical and Process Engineering** but later developed a strong interest in technology, computing, and complex systems and decided to separately pursue **Computer Science** on my own pace so as to better understand them at a deeper level.
 
