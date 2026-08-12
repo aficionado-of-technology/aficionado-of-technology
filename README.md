@@ -2,9 +2,9 @@
 
 ### Chemical & Process Engineer → Computer Science → Technology Aficionado
 
-I'm a **Chemical and Process Engineer** who developed a strong interest in technology, computing, and complex systems and decided to pursue **Computer Science** to understand them at a deeper level.
+I have a background in **Chemical and Process Engineering** but later developed a strong interest in technology, computing, and complex systems and decided to separately pursue **Computer Science** on my own pace so as to better understand them at a deeper level.
 
-My engineering background taught me to think in terms of systems, processes, optimization, reliability, troubleshooting, and continuous improvement. I'm now applying that mindset to software, infrastructure, networking, cybersecurity, and computer science.
+My education and career background has taught me to think in terms of systems, processes, optimization, reliability, troubleshooting, and continuous improvement. I'm now applying that mindset to software, infrastructure, networking, cybersecurity, and computer science.
 
 I don't just want to use technology.
 
