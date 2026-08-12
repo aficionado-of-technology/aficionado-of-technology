@@ -1,4 +1,4 @@
-## Hi, I'm Vincent 👋
+## Hi, I'm Vincent Ohola 👋
 
 ### Chemical & Process Engineer → Computer Science → Technology Aficionado
 
