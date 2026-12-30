@@ -1,9 +1,16 @@
 # Project Collaboration and Delivery Workflow
 
+**Document ID:** PROJECT-WORKFLOW-001
+**Document Title:** Project Collaboration and Delivery Workflow
+**Revision:** 1.0
+**Status:** Draft / Controlled Baseline
+**Owner:** Vincent Ohola
+**Effective Date:** 2026-12-30
+
 **Document type:** Project engineering standard
 **Applies to:** Repositories maintained with the project owner and ChatGPT assistance
-**Status:** Living reference; tailor each project to its own risk and deployment model
-**Owner and final approver:** Repository owner
+**Maintenance note:** Living reference; tailor each project to its own risk and deployment model
+**Final approver:** Repository owner
 
 This document is the starting point for new projects and changes to existing projects. It records the working method established across the Pi-hole, website, Termix, monitoring and homelab projects. It is intentionally practical: the repository and its current operational documentation remain the source of truth for project-specific facts.
 
@@ -12,6 +19,7 @@ This document is the starting point for new projects and changes to existing pro
 ### Project owner
 
 The project owner:
+
 - defines the goal, priorities, budget/resource limits and acceptable risk;
 - owns the repositories, infrastructure, credentials and production environments;
 - reviews pull requests and makes the final merge decision;
@@ -21,6 +29,7 @@ The project owner:
 ### AI engineering assistant — ChatGPT (OpenAI)
 
 The assistant supports:
+
 - requirements clarification, project planning and architecture;
 - repository discovery and implementation planning;
 - code changes, scripts, tests and failure-injection design;
@@ -48,6 +57,7 @@ AI assistance is not a substitute for owner review or acceptance. ChatGPT is not
 ### 3.1 Establish the brief
 
 Before implementation, produce a short project brief containing:
+
 - problem to solve and intended users;
 - desired result and measurable acceptance criteria;
 - existing systems, versions, network boundaries and dependencies;
@@ -64,6 +74,7 @@ Ask only for information that materially affects a safe design. Use known projec
 Inspect the actual repository, current branch, recent commits, existing documentation, tests, deployment scripts and runtime state available to the session. For an existing deployment, establish its identity and baseline before proposing changes.
 
 Separate:
+
 - verified facts;
 - assumptions that need confirmation;
 - proposed design decisions;
@@ -80,6 +91,7 @@ Prefer native, lightweight tooling where practical. Do not add monitoring agents
 ### 3.4 Create the repository foundation
 
 A typical repository should have:
+
 - a useful README with scope, prerequisites, commands, current status and roadmap;
 - a clear source/configuration layout;
 - a Makefile or equivalent operator command interface where it simplifies repeatable work;
@@ -94,6 +106,7 @@ Keep credentials, PATs, private keys, OAuth files, live `.env` files, database d
 ## 4. Implement in small, reviewable changes
 
 For each change:
+
 1. Confirm the current repository, base branch and current implementation.
 2. State the intended behavior and acceptance criteria.
 3. Create a descriptive feature or fix branch from the verified current `main`.
@@ -183,6 +196,7 @@ The exact sequence is project-specific. Some projects stage immutable releases; 
 ### Smoke-test meaning
 
 A smoke test should test the critical service behavior, not just whether a process exists. Examples include:
+
 - HTTP response and expected route/content;
 - TLS certificate and reverse-proxy readiness;
 - authenticated health or API response where safe;
@@ -210,6 +224,7 @@ Test restore procedures in a disposable target where possible. If a full product
 ## 9. Production operating discipline
 
 The default interaction style for operational troubleshooting is:
+
 - one actionable command or step at a time;
 - wait for the actual output before selecting the next command;
 - do not repeat completed checks or ask for known information again;
@@ -224,6 +239,7 @@ Do not promise background work or a later result. Complete available work in the
 ## 10. Documentation and phase closeout
 
 Keep documentation proportional and authoritative:
+
 - **README:** purpose, scope, setup path, common commands, current status and roadmap.
 - **Architecture/design document:** component boundaries, data flow and important decisions.
 - **Operations runbook:** deployment, health, backups, rollback, restore and troubleshooting.
@@ -231,6 +247,7 @@ Keep documentation proportional and authoritative:
 - **Project workflow:** this shared lifecycle and review standard.
 
 At the end of a phase, record:
+
 - accepted deliverables and exact repository/deployed revisions;
 - PRs and relevant successful CI run IDs;
 - live test commands and observed results;
@@ -244,6 +261,7 @@ A phase can be declared complete when its agreed acceptance criteria are met and
 ## 11. Existing projects and returning to a project
 
 When changing an existing project:
+
 1. Identify the repository and verify access to its current default branch.
 2. Read this workflow and the project's README, architecture and operations documents.
 3. Inspect recent commits, open PRs, current implementation and relevant tests.
@@ -278,7 +296,6 @@ Where a project README has a Collaboration or Credits section, use a clear and m
 
 This records AI assistance honestly without implying that ChatGPT is a GitHub user, legal co-owner, human contributor or replacement for the project's upstream authors.
 
-
 ## 13. Required workflow document in every repository
 
 Every owner-maintained repository must carry a complete local copy of this standard at `docs/PROJECT_WORKFLOW.md`, including repositories that primarily hold documentation, designs or profile content. This is a required project bootstrap document, not an optional README link.
@@ -297,7 +314,12 @@ When starting a new repository, create `docs/PROJECT_WORKFLOW.md` from the canon
 
 The local copy may be extended with a clearly labeled project-specific appendix only when the shared standard remains intact. Project-specific instructions must not contradict the owner-approval, PR-first, exact-commit CI and deployment-safety requirements in this standard.
 
-
 ---
 
 **Working agreement:** This document is the common starting point. Project-specific READMEs and runbooks take precedence for actual commands, system identities, production boundaries and tested behavior. Update this standard through a reviewed PR when the collaboration method materially changes.
+
+## Revision History
+
+| Revision | Date | Description | Author |
+|---|---|---|---|
+| 1.0 | 2026-12-30 | Established the shared project collaboration, PR, CI, deployment and documentation standard. | Vincent Ohola |
