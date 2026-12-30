@@ -240,3 +240,8 @@ and understanding how the pieces fit together.
 > **Don't just use the technology. Understand it.**
 
 ### Build. Break. Understand. Rebuild.
+
+
+## Repository workflow
+
+This repository follows the owner-reviewed [Project Collaboration and Delivery Workflow](docs/PROJECT_WORKFLOW.md). Changes are proposed through pull requests and reviewed before merge.
